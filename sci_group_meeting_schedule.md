@@ -5,7 +5,7 @@
 * October 12th - skipped
 * October 19th - Luke
 * October 26th - Sikan [ThinkPRM](https://arxiv.org/pdf/2504.16828)
-* November 2nd - Gabriel
+* November 2nd - Gabriel [The Illusion of Multi-Agent Advantage](https://arxiv.org/abs/2606.13003)
 * November 9th - Vlad
 * ...
 * November 16th - cancelled for SC
