@@ -9,7 +9,8 @@
 * November 9th - Vlad
 * ...
 * November 16th - cancelled for SC
-* November 23rd - Thanksgiving week 
+* November 23rd - Thanksgiving week
+* November 30th - Jixian VIS/SC recap
   
 ## Upcoming SCI Events 2026
 * TACCSTER September 21-22
