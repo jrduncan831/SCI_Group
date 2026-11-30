@@ -4,19 +4,20 @@
 * November 30th - Jixian VIS/SC recap
 * December 7 - Amit
 * December 14 - Luke
-* December 21 - Gabriel
+* December 21 - year closeout discussion
 * December 28 - winter break
 
 ## 2027
 * January 4 - open group discussion
-* January 11 - Vlad
-* January 18 - Jixian
+* January 11 - Gabriel
+* January 18 - Vlad
 * January 25 - MLK day
 * February 1 - guest?
-* February 8 - Amit
-* February 15 - Luke
-* February 22 - Gabriel
-* March 1 - Juliana
+* February 8 - Jixian
+* February 15 - Amit
+* February 22 - Luke
+* March 1 - Gabriel
+* March 8 - Juliana
 
 ## Upcoming SCI Events 2027
 * CosmicAI Bootcamp TBD 
