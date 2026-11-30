@@ -1,21 +1,22 @@
 # SCI Group meeting schedule 
 
 ## 2026
-* October 5th - Amit
-* October 12th - skipped
-* October 19th - Luke
-* October 26th - Sikan [ThinkPRM](https://arxiv.org/pdf/2504.16828)
-* November 2nd - Gabriel [The Illusion of Multi-Agent Advantage](https://arxiv.org/abs/2606.13003)
-* November 9th - Vlad
-* ...
-* November 16th - cancelled for SC
-* November 23rd - Thanksgiving week
 * November 30th - Jixian VIS/SC recap
-  
-## Upcoming SCI Events 2026
-* TACCSTER September 21-22
-* Fall ML tutorial TBD
-* Supercomputing 26 November 15-20
+* December 7 - Amit
+* December 14 - Luke
+* December 21 - Gabriel
+* December 28 - winter break
+
+## 2027
+* January 4 - open group discussion
+* January 11 - Vlad
+* January 18 - Jixian
+* January 25 - MLK day
+* February 1 - guest?
+* February 8 - Amit
+* February 15 - Luke
+* February 22 - Gabriel
+* March 1 - Juliana
 
 ## Upcoming SCI Events 2027
 * CosmicAI Bootcamp TBD 
@@ -64,6 +65,14 @@
 * September 7th - Labor Day
 * September 14th - Jixian updates on the [HPC GPT](https://hpcgpt.tacc.utexas.edu/) (use TACC VPN). Discussion of next step
 * September 21st - CANCELLED for TACCSTER
+* October 5th - Amit
+* October 12th - skipped
+* October 19th - Luke
+* October 26th - Sikan [ThinkPRM](https://arxiv.org/pdf/2504.16828)
+* November 2nd - Gabriel [The Illusion of Multi-Agent Advantage](https://arxiv.org/abs/2606.13003)
+* November 9th - Vlad
+* November 16th - cancelled for SC
+* November 23rd - Thanksgiving week
 
 ## 2025 
 * January 6 - Gabriel - Fine-Tuning Beyond Weights via [Multi-Agent System Tuning](https://arxiv.org/html/2402.16823v3), [Single Agent Tuning](https://arxiv.org/abs/2305.10601), [Prompt Tuning](https://arxiv.org/abs/2309.03409)
