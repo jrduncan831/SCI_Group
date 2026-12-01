@@ -20,7 +20,7 @@
 * March 8 - Juliana
 
 ## Upcoming SCI Events 2027
-* CosmicAI Bootcamp TBD 
+* CosmicAI Bootcamp June 7-11 
 * [PEARC 27](https://pearc.acm.org/pearc27/) July 11-15
 * Summer ML Institute tentatively July 26th - July 30th 
 
