@@ -2,17 +2,17 @@
 
 ## 2026
 * November 30th - Jixian VIS/SC recap
-* December 7 - Amit
-* December 14 - Luke
+* December 7 - Cancelled
+* December 14 - Amit
 * December 21 - year closeout discussion
 * December 28 - winter break
 
 ## 2027
 * January 4 - open group discussion
-* January 11 - Gabriel
-* January 18 - Vlad
+* January 11 - Luke
+* January 18 - Gabriel
 * January 25 - MLK day
-* February 1 - guest?
+* February 1 - Vlad
 * February 8 - Jixian
 * February 15 - Amit
 * February 22 - Luke
